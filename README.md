@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Khalil Bouakrif</h1>
 <h3 align="center">A passionate full stack développer from algéria</h3>
 
-- 👨‍💻 All of my projects are available at [https://5alil18.github.io/khalil_bou/](https://5alil18.github.io/khalil_bou/)
+- 👨‍💻 All of my information available at [https://5alil18.github.io/khalil_bou/](https://5alil18.github.io/khalil_bou/)
 
-- 💬 Ask me about **react**
+- 💬 Ask me about **React & Node.js & Express & dataBase(mongooDB,PostgreSQL,MySQL)**
 
 - 📫 How to reach me **bouakrifkhalil805@gmail.com**
 
